@@ -1,0 +1,16 @@
+# Object files
+*.o
+
+# Executables
+rbtree
+*.out
+*.exe
+
+# macOS system files
+.DS_Store
+
+# Debug folders (Mac)
+*.dSYM/
+
+# Logs
+*.log
